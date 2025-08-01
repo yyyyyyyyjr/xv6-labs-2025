@@ -2,8 +2,7 @@
 #include "kernel/stat.h"
 #include "user/user.h"
 
-int
-main(int argc, char *argv[])
+int main(int argc, char *argv[]) //参数1表示命令行参数数量，参数2依次存放命令行参数
 {
   int i;
 

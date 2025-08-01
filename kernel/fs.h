@@ -54,7 +54,7 @@ struct dinode {
 #define DIRSIZ 14
 
 struct dirent {
-  ushort inum;
-  char name[DIRSIZ];
+  ushort inum; // 对应的inode号
+  char name[DIRSIZ]; // 文件或者子目录的名称
 };
 
